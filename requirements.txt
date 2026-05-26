@@ -1,0 +1,6 @@
+pymongo
+pdfplumber
+groq
+python-dotenv
+flask
+streamlit
